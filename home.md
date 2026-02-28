@@ -1,4 +1,4 @@
-<span id="index"></span>
+<span id="home"></span>
 
 <div class="landing">
 

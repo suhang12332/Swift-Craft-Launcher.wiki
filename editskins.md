@@ -92,6 +92,6 @@ If the character avatar in the bottom left corner is replaced with your new skin
 
 <div class="LinkUniversal">
 
-<a href="home#index" class="xRef AppleTopic">← Back to Index</a>
+<a href="home" class="xRef AppleTopic">← Back to Index</a>
 
 </div>

@@ -177,6 +177,6 @@ Special thanks to the following projects for their contributions to this launche
 
 <div class="LinkUniversal">
 
-<a href="home#index" class="xRef AppleTopic">← Back to Index</a>
+<a href="home" class="xRef AppleTopic">← Back to Index</a>
 
 </div>

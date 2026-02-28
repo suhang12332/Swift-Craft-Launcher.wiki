@@ -146,6 +146,6 @@ When your player information appears in the bottom left corner of the launcher, 
 
 <div class="LinkUniversal">
 
-<a href="home#index" class="xRef AppleTopic">← Back to Index</a>
+<a href="home" class="xRef AppleTopic">← Back to Index</a>
 
 </div>

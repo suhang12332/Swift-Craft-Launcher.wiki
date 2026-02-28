@@ -150,6 +150,6 @@ The installed modpack will appear in the "Game List" on the left.
 
 <div class="LinkUniversal">
 
-<a href="home#index" class="xRef AppleTopic">← Back to Index</a>
+<a href="home" class="xRef AppleTopic">← Back to Index</a>
 
 </div>

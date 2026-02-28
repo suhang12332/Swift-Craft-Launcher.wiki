@@ -214,6 +214,6 @@ You can view detailed import progress in the progress interface. After import is
 
 <div class="LinkUniversal">
 
-<a href="home#index" class="xRef AppleTopic">← Back to Index</a>
+<a href="home" class="xRef AppleTopic">← Back to Index</a>
 
 </div>

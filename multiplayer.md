@@ -384,6 +384,6 @@ No. Room codes themselves do not expire, but the validity of the room depends on
 
 <div class="LinkUniversal">
 
-<a href="home#index" class="xRef AppleTopic">← Back to Index</a>
+<a href="home" class="xRef AppleTopic">← Back to Index</a>
 
 </div>
