@@ -1,7 +1,7 @@
 <span id="register"></span>
 
 <figure class="topicIcon">
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher/main/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac32pt2x.png" width="30" height="30" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher/main/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac32pt2x.png" height="30" width="30">
 </figure>
 
 # Account Login
@@ -21,7 +21,7 @@ No network verification required. Enter any username to start playing. Only suit
 Click "Add Player" in the launcher.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-1_1.png" alt="Add Player button" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-1_1.png" alt="Add Player button">
 </figure>
 
 </div>
@@ -37,7 +37,7 @@ Click "Add Player" in the launcher.
 Select the "Offline" option in the top right corner, enter your desired player name, then click "Create Account".
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-1_2.png" alt="Offline mode selection" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-1_2.png" alt="Offline mode selection">
 </figure>
 
 </div>
@@ -53,7 +53,7 @@ Select the "Offline" option in the top right corner, enter your desired player n
 When your player information appears in the bottom left corner of the launcher, the account has been successfully added.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-1_3.png" alt="Account added successfully" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-1_3.png" alt="Account added successfully">
 </figure>
 
 </div>
@@ -73,7 +73,7 @@ Authenticate using your official Microsoft account. This is the only way to acce
 Click "Add Player" in the launcher.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-1_1.png" alt="Add Player button" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-1_1.png" alt="Add Player button">
 </figure>
 
 </div>
@@ -89,7 +89,7 @@ Click "Add Player" in the launcher.
 Select the "Microsoft" option in the top right corner, then click "Start Login".
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-2_2.png" alt="Microsoft login option" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-2_2.png" alt="Microsoft login option">
 </figure>
 
 </div>
@@ -105,7 +105,7 @@ Select the "Microsoft" option in the top right corner, then click "Start Login".
 Click to allow opening the browser, then follow the instructions on the webpage to log in to your Microsoft account and authorize Swift Craft Launcher.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-2_3.png" alt="Browser login" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-2_3.png" alt="Browser login">
 </figure>
 
 </div>
@@ -121,7 +121,7 @@ Click to allow opening the browser, then follow the instructions on the webpage 
 Return to the launcher and confirm the addition.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-2_4.png" alt="Confirm addition" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-2_4.png" alt="Confirm addition">
 </figure>
 
 </div>
@@ -137,7 +137,7 @@ Return to the launcher and confirm the addition.
 When your player information appears in the bottom left corner of the launcher, the account has been successfully added.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-2_5.png" alt="Account added successfully" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-2_5.png" alt="Account added successfully">
 </figure>
 
 </div>
