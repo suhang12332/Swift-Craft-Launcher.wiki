@@ -1,7 +1,7 @@
 <span id="introduce"></span>
 
 <figure class="topicIcon">
-<img src="_wiki_help/media/0d10746bc526028b0562eae53e0afd78b67f6a3d.png" width="30" height="30" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher/main/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac32pt2x.png" width="30" height="30" />
 </figure>
 
 # Project Overview

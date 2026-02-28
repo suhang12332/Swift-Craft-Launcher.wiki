@@ -1,7 +1,7 @@
 <span id="addresources"></span>
 
 <figure class="topicIcon">
-<img src="_wiki_help/media/0d10746bc526028b0562eae53e0afd78b67f6a3d.png" width="30" height="30" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher/main/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac32pt2x.png" width="30" height="30" />
 </figure>
 
 # Add Resources
@@ -27,7 +27,7 @@ Adding resource packs, data packs, and shaders follows the same process as insta
 In the "Game List" on the left, select the game for which you want to install mods, then click the top button to enter the "Resource Library".
 
 <figure>
-<img src="_wiki_help/media/2deadb600fa6f5f8075df1220a8a0ed326cd41a6.png" alt="Resource Library" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/addresources/3-1_1.png" alt="Resource Library" />
 </figure>
 
 </div>
@@ -43,7 +43,7 @@ In the "Game List" on the left, select the game for which you want to install mo
 Select the "Mods" option at the top, use the search bar on the right to find the mod you want to add. Once you find the mod, click "Install".
 
 <figure>
-<img src="_wiki_help/media/17ae8fca799420fd6ec5705d4ba785e35b84ffd0.png" alt="Mod search" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/addresources/3-1_2.png" alt="Mod search" />
 </figure>
 
 </div>
@@ -59,7 +59,7 @@ Select the "Mods" option at the top, use the search bar on the right to find the
 Some mods may display an interface as shown. This is because the mod requires other mods as dependencies to run. Don't worry, after clicking "Download All", the launcher will automatically install them for you. After the mod installation is complete, click the top button to return to "Installed".
 
 <figure>
-<img src="_wiki_help/media/bd13cf464519edd3c0fd355df5b6c9332679c1b7.png" alt="Dependency installation" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/addresources/3-1_3.png" alt="Dependency installation" />
 </figure>
 
 </div>
@@ -75,7 +75,7 @@ Some mods may display an interface as shown. This is because the mod requires ot
 When the mod you just downloaded appears on the "Installed" page, the mod has been installed.
 
 <figure>
-<img src="_wiki_help/media/44a22bb9bbf16ddc994f05f4134c2978178053aa.png" alt="Installed mods" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/addresources/3-1_4.png" alt="Installed mods" />
 </figure>
 
 </div>
@@ -93,7 +93,7 @@ When the mod you just downloaded appears on the "Installed" page, the mod has be
 In the "Resource List" on the left, select "Modpacks". In the top search bar, search for the modpack you want to add, then click "Install".
 
 <figure>
-<img src="_wiki_help/media/76aee3ffd66d9c6ba39fb841d8cce305578484ef.png" alt="Modpack search" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/addresources/3-6_1.png" alt="Modpack search" />
 </figure>
 
 </div>
@@ -109,7 +109,7 @@ In the "Resource List" on the left, select "Modpacks". In the top search bar, se
 Select "Game Version" and "Modpack Version", name the version, then click "Download".
 
 <figure>
-<img src="_wiki_help/media/56c8c3e89bb365f0ff83c709e21f4043ba083d76.png" alt="Modpack configuration" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/addresources/3-6_2.png" alt="Modpack configuration" />
 </figure>
 
 </div>
@@ -125,7 +125,7 @@ Select "Game Version" and "Modpack Version", name the version, then click "Downl
 The launcher will automatically install Java and the modpack for you.
 
 <figure>
-<img src="_wiki_help/media/0355c27bcf1f870bbb65d583bac3a89415e7b764.png" alt="Modpack installation" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/addresources/3-6_3.png" alt="Modpack installation" />
 </figure>
 
 </div>
@@ -141,7 +141,7 @@ The launcher will automatically install Java and the modpack for you.
 The installed modpack will appear in the "Game List" on the left.
 
 <figure>
-<img src="_wiki_help/media/674d3e08e7a9231fe6c74e61e4e7930d0ab61c61.png" alt="Modpack complete" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/addresources/3-6_4.png" alt="Modpack complete" />
 </figure>
 
 </div>

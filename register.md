@@ -1,7 +1,7 @@
 <span id="register"></span>
 
 <figure class="topicIcon">
-<img src="_wiki_help/media/0d10746bc526028b0562eae53e0afd78b67f6a3d.png" width="30" height="30" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher/main/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac32pt2x.png" width="30" height="30" />
 </figure>
 
 # Account Login
@@ -21,7 +21,7 @@ No network verification required. Enter any username to start playing. Only suit
 Click "Add Player" in the launcher.
 
 <figure>
-<img src="_wiki_help/media/a6305f91ac01d9c8526a87748379785db0f7e38d.png" alt="Add Player button" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-1_1.png" alt="Add Player button" />
 </figure>
 
 </div>
@@ -37,7 +37,7 @@ Click "Add Player" in the launcher.
 Select the "Offline" option in the top right corner, enter your desired player name, then click "Create Account".
 
 <figure>
-<img src="_wiki_help/media/e4d3b22b503660bb257aa4d0a8bf8ac866a46be1.png" alt="Offline mode selection" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-1_2.png" alt="Offline mode selection" />
 </figure>
 
 </div>
@@ -53,7 +53,7 @@ Select the "Offline" option in the top right corner, enter your desired player n
 When your player information appears in the bottom left corner of the launcher, the account has been successfully added.
 
 <figure>
-<img src="_wiki_help/media/f625759555c79c1f9dabe28b4a543e099e32d43d.png" alt="Account added successfully" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-1_3.png" alt="Account added successfully" />
 </figure>
 
 </div>
@@ -73,7 +73,7 @@ Authenticate using your official Microsoft account. This is the only way to acce
 Click "Add Player" in the launcher.
 
 <figure>
-<img src="_wiki_help/media/a6305f91ac01d9c8526a87748379785db0f7e38d.png" alt="Add Player button" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-1_1.png" alt="Add Player button" />
 </figure>
 
 </div>
@@ -89,7 +89,7 @@ Click "Add Player" in the launcher.
 Select the "Microsoft" option in the top right corner, then click "Start Login".
 
 <figure>
-<img src="_wiki_help/media/04e84b9626179aa5e0bb2ae82958b541b6fabcb2.png" alt="Microsoft login option" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-2_2.png" alt="Microsoft login option" />
 </figure>
 
 </div>
@@ -105,7 +105,7 @@ Select the "Microsoft" option in the top right corner, then click "Start Login".
 Click to allow opening the browser, then follow the instructions on the webpage to log in to your Microsoft account and authorize Swift Craft Launcher.
 
 <figure>
-<img src="_wiki_help/media/775ac8214907415537921e9c1bf748ef2b125e88.png" alt="Browser login" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-2_3.png" alt="Browser login" />
 </figure>
 
 </div>
@@ -121,7 +121,7 @@ Click to allow opening the browser, then follow the instructions on the webpage 
 Return to the launcher and confirm the addition.
 
 <figure>
-<img src="_wiki_help/media/37cd7f88b5d672e246104989a427a705a9a2b2af.png" alt="Confirm addition" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-2_4.png" alt="Confirm addition" />
 </figure>
 
 </div>
@@ -137,7 +137,7 @@ Return to the launcher and confirm the addition.
 When your player information appears in the bottom left corner of the launcher, the account has been successfully added.
 
 <figure>
-<img src="_wiki_help/media/03b0b66323f20776a3044a46efe83b1b3dfdb4d5.png" alt="Account added successfully" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/register/1-2_5.png" alt="Account added successfully" />
 </figure>
 
 </div>

@@ -7,7 +7,7 @@
 <div class="Hero">
 
 <figure class="app-icon">
-<img src="_wiki_help/media/5ef8395787d63721c7f404eb74a5d21f041751c5.png" alt="Swift Craft Launcher icon" />
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher/main/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac512pt2x.png" alt="Swift Craft Launcher icon" />
 </figure>
 
 <div>
