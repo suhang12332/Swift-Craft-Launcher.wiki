@@ -1,7 +1,7 @@
 <span id="settings"></span>
 
 <figure class="topicIcon">
-<img src="_wiki_help/en/media/0d10746bc526028b0562eae53e0afd78b67f6a3d.png" width="30" height="30" />
+<img src="_wiki_help/media/0d10746bc526028b0562eae53e0afd78b67f6a3d.png" width="30" height="30" />
 </figure>
 
 # Launcher Settings
@@ -11,7 +11,7 @@ Swift Craft Launcher provides various configuration options to customize your ex
 # General Settings
 
 <figure>
-<img src="_wiki_help/en/media/c47ad4613ba4a0247b452a1f792e951d7737e7dc.png" alt="General settings" />
+<img src="_wiki_help/media/c47ad4613ba4a0247b452a1f792e951d7737e7dc.png" alt="General settings" />
 </figure>
 
 <div id="settings-language" class="Task">
@@ -115,7 +115,7 @@ Configure GitHub proxy settings to automatically add proxy prefixes to GitHub-re
 # Game Settings
 
 <figure>
-<img src="_wiki_help/en/media/f6fac3a96d9ab1da5db2348d70de5fbaa0fb450a.png" alt="Game settings" />
+<img src="_wiki_help/media/f6fac3a96d9ab1da5db2348d70de5fbaa0fb450a.png" alt="Game settings" />
 </figure>
 
 <div id="settings-api-source" class="Task">
@@ -169,7 +169,7 @@ Display cache file count and total size (read-only).
 # Game Advanced Settings
 
 <figure>
-<img src="_wiki_help/en/media/d64e710c6d12c12e656dc5c41863f4b62fef8f00.png" alt="Game advanced settings" />
+<img src="_wiki_help/media/d64e710c6d12c12e656dc5c41863f4b62fef8f00.png" alt="Game advanced settings" />
 </figure>
 
 <div id="settings-java-path" class="Task">
@@ -277,7 +277,7 @@ Set environment variables for game runtime.
 # AI Settings
 
 <figure>
-<img src="_wiki_help/en/media/246236c0d638f5015d12496fec13f1a579acf9d6.png" alt="AI settings" />
+<img src="_wiki_help/media/246236c0d638f5015d12496fec13f1a579acf9d6.png" alt="AI settings" />
 </figure>
 
 Swift Craft Launcher integrates AI assistant functionality, supporting multiple AI providers for game crash analysis, problem solving, and other scenarios.

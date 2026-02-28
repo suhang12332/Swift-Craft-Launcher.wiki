@@ -1,7 +1,7 @@
 <span id="addgame"></span>
 
 <figure class="topicIcon">
-<img src="_wiki_help/en/media/0d10746bc526028b0562eae53e0afd78b67f6a3d.png" width="30" height="30" />
+<img src="_wiki_help/media/0d10746bc526028b0562eae53e0afd78b67f6a3d.png" width="30" height="30" />
 </figure>
 
 # Add Game
@@ -31,7 +31,7 @@ Swift Craft Launcher supports installing Vanilla Minecraft as well as mod loader
 Click "Add Game" in the launcher.
 
 <figure>
-<img src="_wiki_help/en/media/ed1da40407cf21581585ce2567e668cd383410f4.png" alt="Add Game button" />
+<img src="_wiki_help/media/ed1da40407cf21581585ce2567e668cd383410f4.png" alt="Add Game button" />
 </figure>
 
 </div>
@@ -47,7 +47,7 @@ Click "Add Game" in the launcher.
 Select the mod loader, game version, and game name (the name displayed in the game list). You can also click the "Game Icon" area to select an image as the game icon. When done, click "Confirm".
 
 <figure>
-<img src="_wiki_help/en/media/ea8e239430ac71fe7f0031c952e6335a9cff2687.png" alt="Game configuration" />
+<img src="_wiki_help/media/ea8e239430ac71fe7f0031c952e6335a9cff2687.png" alt="Game configuration" />
 </figure>
 
 </div>
@@ -63,7 +63,7 @@ Select the mod loader, game version, and game name (the name displayed in the ga
 Wait for the download to complete. When the newly installed version appears in the "Game List" on the left, the game has been successfully installed. You can then click "Launch" to start the game, or click "Path" to open the version's folder.
 
 <figure>
-<img src="_wiki_help/en/media/781be2ad9406d16d5938767f2ca5c2c3cfbc0066.png" alt="Game list" />
+<img src="_wiki_help/media/781be2ad9406d16d5938767f2ca5c2c3cfbc0066.png" alt="Game list" />
 </figure>
 
 </div>
@@ -83,7 +83,7 @@ Swift Craft Launcher supports importing mod packs (ModPack) from local file syst
 Click the "Import Mod Pack" button in the launcher, then select a local mod pack file (.zip or .mrpack format). You can also drag and drop the mod pack file directly into the launcher.
 
 <figure>
-<img src="_wiki_help/en/media/a290281f1ebf641c34051af98e60f79867ce2092.png" alt="Select mod pack file" />
+<img src="_wiki_help/media/a290281f1ebf641c34051af98e60f79867ce2092.png" alt="Select mod pack file" />
 </figure>
 
 </div>
@@ -99,7 +99,7 @@ Click the "Import Mod Pack" button in the launcher, then select a local mod pack
 The launcher will automatically parse the mod pack file and display mod pack information, including: mod pack name, version, game version, and Mod Loader type. The game name will be automatically filled (format: mod pack name-version-timestamp), and you can also customize it.
 
 <figure>
-<img src="_wiki_help/en/media/fd7e90a61e87e60e1820f1476b6b391263803d08.png" alt="Mod pack information" />
+<img src="_wiki_help/media/fd7e90a61e87e60e1820f1476b6b391263803d08.png" alt="Mod pack information" />
 </figure>
 
 </div>
@@ -127,7 +127,7 @@ After clicking "Confirm", the launcher will start installing the mod pack. The i
 You can view detailed installation progress in the progress interface. After installation is complete, the mod pack will appear in the game list.
 
 <figure>
-<img src="_wiki_help/en/media/954b34d918418318faa24f214105d447167a9eb9.png" alt="Mod pack installation progress" />
+<img src="_wiki_help/media/954b34d918418318faa24f214105d447167a9eb9.png" alt="Mod pack installation progress" />
 </figure>
 
 <div class="Alert">
@@ -153,7 +153,7 @@ Swift Craft Launcher supports importing game instances from other Minecraft laun
 Click the "Import from Other Launcher" button in the launcher, then select the launcher type (MultiMC or Prism Launcher), and select the instance folder to import.
 
 <figure>
-<img src="_wiki_help/en/media/3e70cc786ac2ed1606164efcd9fe71c83d06b3e5.png" alt="Select launcher type and instance" />
+<img src="_wiki_help/media/3e70cc786ac2ed1606164efcd9fe71c83d06b3e5.png" alt="Select launcher type and instance" />
 </figure>
 
 </div>

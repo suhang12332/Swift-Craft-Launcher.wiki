@@ -1,7 +1,7 @@
 <span id="editskins"></span>
 
 <figure class="topicIcon">
-<img src="_wiki_help/en/media/0d10746bc526028b0562eae53e0afd78b67f6a3d.png" width="30" height="30" />
+<img src="_wiki_help/media/0d10746bc526028b0562eae53e0afd78b67f6a3d.png" width="30" height="30" />
 </figure>
 
 # Edit Skins
@@ -19,7 +19,7 @@ Swift Craft Launcher allows you to customize player skins, switch between skin m
 Click "Skin Manager" to open the skin management interface.
 
 <figure>
-<img src="_wiki_help/en/media/0c0949e327f1a0dbb4fc8bac38ed083e77f0ed42.png" alt="Skin Manager" />
+<img src="_wiki_help/media/0c0949e327f1a0dbb4fc8bac38ed083e77f0ed42.png" alt="Skin Manager" />
 </figure>
 
 </div>
@@ -35,7 +35,7 @@ Click "Skin Manager" to open the skin management interface.
 The Skin Manager provides several options: "Switch Skin Model", "Upload Local Skin", "Cape Modification", and "Reset to Default Skin".
 
 <figure>
-<img src="_wiki_help/en/media/92f0c56deaf44e03e1414520f7f2492d44b2908d.png" alt="Skin Manager features" />
+<img src="_wiki_help/media/92f0c56deaf44e03e1414520f7f2492d44b2908d.png" alt="Skin Manager features" />
 </figure>
 
 </div>
@@ -51,7 +51,7 @@ The Skin Manager provides several options: "Switch Skin Model", "Upload Local Sk
 Click "Upload Skin", select a local skin file from your computer, then click "Open".
 
 <figure>
-<img src="_wiki_help/en/media/df2723eb7b8458b4908f29941180cb63b855398a.png" alt="Select skin file" />
+<img src="_wiki_help/media/df2723eb7b8458b4908f29941180cb63b855398a.png" alt="Select skin file" />
 </figure>
 
 </div>
@@ -67,7 +67,7 @@ Click "Upload Skin", select a local skin file from your computer, then click "Op
 After confirming everything is correct, click "Apply Changes" to save your new skin.
 
 <figure>
-<img src="_wiki_help/en/media/bd07cb1ffc1c882ad3b42ca9ce29b3186d467104.png" alt="Apply changes" />
+<img src="_wiki_help/media/bd07cb1ffc1c882ad3b42ca9ce29b3186d467104.png" alt="Apply changes" />
 </figure>
 
 </div>
@@ -83,7 +83,7 @@ After confirming everything is correct, click "Apply Changes" to save your new s
 If the character avatar in the bottom left corner is replaced with your new skin, the upload was successful.
 
 <figure>
-<img src="_wiki_help/en/media/da097708e5223bdde7ac5560716f69136e6fb84d.png" alt="Upload successful" />
+<img src="_wiki_help/media/da097708e5223bdde7ac5560716f69136e6fb84d.png" alt="Upload successful" />
 </figure>
 
 </div>

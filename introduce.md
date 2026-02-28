@@ -1,7 +1,7 @@
 <span id="introduce"></span>
 
 <figure class="topicIcon">
-<img src="_wiki_help/en/media/0d10746bc526028b0562eae53e0afd78b67f6a3d.png" width="30" height="30" />
+<img src="_wiki_help/media/0d10746bc526028b0562eae53e0afd78b67f6a3d.png" width="30" height="30" />
 </figure>
 
 # Project Overview
