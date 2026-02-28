@@ -1,7 +1,7 @@
 <span id="multiplayer"></span>
 
 <figure class="topicIcon">
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher/main/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac32pt2x.png" height="30" width="30">
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher/main/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac32pt2x.png" alt="" height="30" width="30">
 </figure>
 
 # Multiplayer Features
