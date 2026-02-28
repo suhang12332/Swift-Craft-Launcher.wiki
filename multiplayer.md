@@ -1,7 +1,7 @@
 <span id="multiplayer"></span>
 
 <figure class="topicIcon">
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher/main/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac32pt2x.png" alt="" height="30" width="30">
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher/main/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac32pt2x.png" width="30" height="30" />
 </figure>
 
 # Multiplayer Features
@@ -37,7 +37,7 @@ Creating a room allows you to act as the host, letting other players join your m
 Select "Multiplayer" → "Create Room" from the menu bar, or open the create room window through the launcher's multiplayer feature entry.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_1.png" alt="Create Room Window">
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_1.png" alt="Create Room Window" />
 </figure>
 
 </div>
@@ -53,7 +53,7 @@ Select "Multiplayer" → "Create Room" from the menu bar, or open the create roo
 The window will automatically generate a room code in the format `U/XXXX-XXXX-XXXX-XXXX`. You can click the refresh button to regenerate the room code, or click the share button to copy the room code to the clipboard.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_2.png" alt="Room Code Display">
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_2.png" alt="Room Code Display" />
 </figure>
 
 <div class="Alert">
@@ -75,7 +75,7 @@ The window will automatically generate a room code in the format `U/XXXX-XXXX-XX
 Click the "Create" button to start the connection. On first use, EasyTier core components will be automatically downloaded and installed, which may take some time. The system will ask you to enter an administrator password to configure the virtual network.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_3.png" alt="Start Connection">
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_3.png" alt="Start Connection" />
 </figure>
 
 <div class="Alert">
@@ -97,7 +97,7 @@ Click the "Create" button to start the connection. On first use, EasyTier core c
 After a successful connection, the create room window will automatically close, and the status bar will display the connection status. You can now share the room code with other players so they can join your room.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_4.png" alt="Connection Successful">
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_4.png" alt="Connection Successful" />
 </figure>
 
 </div>
@@ -117,7 +117,7 @@ Joining a room allows you to connect to a multiplayer network created by other p
 Select "Multiplayer" → "Join Room" from the menu bar, or open the join room window through the launcher's multiplayer feature entry.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_5.png" alt="Join Room Window">
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_5.png" alt="Join Room Window" />
 </figure>
 
 </div>
@@ -133,7 +133,7 @@ Select "Multiplayer" → "Join Room" from the menu bar, or open the join room wi
 Obtain the room code from the player who created the room, in the format `U/XXXX-XXXX-XXXX-XXXX`. Enter the room code into the input field. The launcher will automatically validate the room code format and supports character mapping (I→1, O→0).
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_6.png" alt="Enter Room Code">
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_6.png" alt="Enter Room Code" />
 </figure>
 
 <div class="Alert">
@@ -155,7 +155,7 @@ Obtain the room code from the player who created the room, in the format `U/XXXX
 Click the "Join" button to start the connection. On first use, EasyTier core components will be automatically downloaded and installed. The system will ask you to enter an administrator password to configure the virtual network.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_7.png" alt="Start Connection">
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_7.png" alt="Start Connection" />
 </figure>
 
 </div>
@@ -171,7 +171,7 @@ Click the "Join" button to start the connection. On first use, EasyTier core com
 After a successful connection, the join room window will automatically close, and the status bar will display the connection status. You can now view other players and devices in the network.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_8.png" alt="Connection Successful">
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_8.png" alt="Connection Successful" />
 </figure>
 
 </div>
@@ -191,7 +191,7 @@ After a successful connection, you can view information about other players and 
 In the create room or join room window, click the "View Details" button to open the peer node list window.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_9.png" alt="View Details Window">
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_9.png" alt="View Details Window" />
 </figure>
 
 </div>
@@ -217,7 +217,7 @@ The peer node list displays information about all devices in the network, includ
 - **Data Traffic**: Amount of data received (RX) and sent (TX)
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_10.png" alt="Node Information">
+<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/multiplayer/6_10.png" alt="Node Information" />
 </figure>
 
 <div class="Alert">
