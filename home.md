@@ -36,8 +36,6 @@ Welcome to Swift Craft Launcher, a native macOS Minecraft launcher built with Sw
 
 - [Add Resources](addresources) - Install mods, resource packs, and more
 
-- [Multiplayer Features](multiplayer) - Create or join multiplayer rooms via room codes
-
 - [Launcher Settings](settings) - Configure the launcher
 
 - [Edit Skins](editskins) - Customize your player skin
