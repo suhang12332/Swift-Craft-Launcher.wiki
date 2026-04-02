@@ -171,6 +171,8 @@ Special thanks to the following projects for their contributions to this launche
 
 - <a href="https://github.com/Oct4Pie/archify" class="URL">Archify - macOS Application Universal Binary Optimization Tool</a>
 
+- <a href="https://github.com/meza/curseforge-fingerprint" class="URL">curseforge-fingerprint - CurseForge mod file fingerprinting algorithm binding</a>
+
 </div>
 
 </div>

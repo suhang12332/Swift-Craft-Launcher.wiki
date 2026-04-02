@@ -11,7 +11,7 @@ Swift Craft Launcher provides various configuration options to customize your ex
 # General Settings
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/settings/4-1_1.png" alt="General settings">
+<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/settings/4-1_1.png" alt="General settings">
 </figure>
 
 <div id="settings-language" class="Task">
@@ -115,7 +115,7 @@ Configure GitHub proxy settings to automatically add proxy prefixes to GitHub-re
 # Game Settings
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/settings/4-3_1.png" alt="Game settings">
+<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/settings/4-3_1.png" alt="Game settings">
 </figure>
 
 <div id="settings-api-source" class="Task">
@@ -169,7 +169,7 @@ Display cache file count and total size (read-only).
 # Game Advanced Settings
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/settings/4-4_1.png" alt="Game advanced settings">
+<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/settings/4-4_1.png" alt="Game advanced settings">
 </figure>
 
 <div id="settings-java-path" class="Task">
@@ -277,7 +277,7 @@ Set environment variables for game runtime.
 # AI Settings
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/settings/4-5_1.png" alt="AI settings">
+<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/settings/4-5_1.png" alt="AI settings">
 </figure>
 
 Swift Craft Launcher integrates AI assistant functionality, supporting multiple AI providers for game crash analysis, problem solving, and other scenarios.

@@ -19,7 +19,7 @@ Swift Craft Launcher allows you to customize player skins, switch between skin m
 Click "Skin Manager" to open the skin management interface.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/editskins/5_1.png" alt="Skin Manager">
+<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/editskins/5_1.png" alt="Skin Manager">
 </figure>
 
 </div>
@@ -35,7 +35,7 @@ Click "Skin Manager" to open the skin management interface.
 The Skin Manager provides several options: "Switch Skin Model", "Upload Local Skin", "Cape Modification", and "Reset to Default Skin".
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/editskins/5_2.png" alt="Skin Manager features">
+<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/editskins/5_2.png" alt="Skin Manager features">
 </figure>
 
 </div>
@@ -51,7 +51,7 @@ The Skin Manager provides several options: "Switch Skin Model", "Upload Local Sk
 Click "Upload Skin", select a local skin file from your computer, then click "Open".
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/editskins/5_3.png" alt="Select skin file">
+<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/editskins/5_3.png" alt="Select skin file">
 </figure>
 
 </div>
@@ -67,7 +67,7 @@ Click "Upload Skin", select a local skin file from your computer, then click "Op
 After confirming everything is correct, click "Apply Changes" to save your new skin.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/editskins/5_4.png" alt="Apply changes">
+<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/editskins/5_4.png" alt="Apply changes">
 </figure>
 
 </div>
@@ -83,7 +83,7 @@ After confirming everything is correct, click "Apply Changes" to save your new s
 If the character avatar in the bottom left corner is replaced with your new skin, the upload was successful.
 
 <figure>
-<img src="https://raw.githubusercontent.com/suhang12332/Swift-Craft-Launcher-Assets/refs/heads/main/imagebed/editskins/5_5.png" alt="Upload successful">
+<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/editskins/5_5.png" alt="Upload successful">
 </figure>
 
 </div>
