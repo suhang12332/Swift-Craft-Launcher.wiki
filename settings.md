@@ -40,6 +40,20 @@ Select theme mode: System, Light, or Dark.
 
 </div>
 
+<div id="settings-layout-style" class="Task">
+
+## Interface Layout Style
+
+<div id="aria-settings-layout-style" class="TaskBody" role="region" aria-hidden="false">
+
+Set the launcher's interface layout style. Available options: **classic** and **focused**.
+
+**classic** fits a more traditional multi-panel layout, while **focused** emphasizes a cleaner and more content-focused experience.
+
+</div>
+
+</div>
+
 <div id="settings-workdir" class="Task">
 
 ## Launcher Working Directory
@@ -112,6 +126,20 @@ Configure GitHub proxy settings to automatically add proxy prefixes to GitHub-re
 
 </div>
 
+<div id="settings-sheet-height-limit" class="Task">
+
+## Global Sheet Height Limit
+
+<div id="aria-settings-sheet-height-limit" class="TaskBody" role="region" aria-hidden="false">
+
+Set the maximum height limit for common Sheet panels in the launcher.
+
+This helps control how tall modal panels appear on different screen sizes. Increase it to show more content, or lower it for a more compact layout.
+
+</div>
+
+</div>
+
 # Game Settings
 
 <figure>
@@ -124,7 +152,21 @@ Configure GitHub proxy settings to automatically add proxy prefixes to GitHub-re
 
 <div id="aria-settings-api-source" class="TaskBody" role="region" aria-hidden="false">
 
-Select the default data source. Available options: Morinth and CurseForge.
+Select the default game resource platform data source. Available options: **Modrinth** and **CurseForge**.
+
+</div>
+
+</div>
+
+<div id="settings-version-snapshot" class="Task">
+
+## Show Snapshot Versions
+
+<div id="aria-settings-version-snapshot" class="TaskBody" role="region" aria-hidden="false">
+
+Control whether snapshot versions are included in the game version list.
+
+When enabled, experimental snapshot builds are shown while creating a game or choosing a version. When disabled, only regular release versions are shown.
 
 </div>
 
@@ -154,6 +196,20 @@ Set the global default memory range (Xms-Xmx).
 
 </div>
 
+<div id="settings-sync-language" class="Task">
+
+## Sync Language to options.txt
+
+<div id="aria-settings-sync-language" class="TaskBody" role="region" aria-hidden="false">
+
+Control whether the launcher's current language is automatically written into the game's `options.txt` when creating a new game.
+
+When enabled, newly created game instances will try to use the same language as the launcher by default.
+
+</div>
+
+</div>
+
 <div id="settings-resource-info" class="Task">
 
 ## Game Resource Information
@@ -166,7 +222,23 @@ Display cache file count and total size (read-only).
 
 </div>
 
+<div id="settings-clear-cache" class="Task">
+
+## Clear Cache
+
+<div id="aria-settings-clear-cache" class="TaskBody" role="region" aria-hidden="false">
+
+Clear cached game resource files managed by the launcher.
+
+This can free disk space, but the launcher may need to download the same resources again later when they are needed.
+
+</div>
+
+</div>
+
 # Game Advanced Settings
+
+Game Advanced Settings are per-game-instance settings. This tab is only available after a specific game has been selected.
 
 <figure>
 <img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/settings/4-4_1.png" alt="Game advanced settings">
@@ -244,7 +316,9 @@ Select performance optimization level:
 
 <div id="aria-settings-memory-range" class="TaskBody" role="region" aria-hidden="false">
 
-Set Xms-Xmx memory range (512 MB - Maximum memory).
+Set a dedicated Xms / Xmx memory range for the current game (512 MB - Maximum memory).
+
+This setting overrides the global default memory allocation and only applies to the currently selected game.
 
 </div>
 
@@ -305,6 +379,8 @@ Select AI service provider. The launcher supports multiple providers with unifie
 <div id="aria-settings-api-key" class="TaskBody" role="region" aria-hidden="false">
 
 Enter your API key for the selected provider. The input field supports show/hide toggle (eye icon) for security. This is a required field and will be validated before sending messages.
+
+For better security, the API key is not stored in regular settings. It is stored in the system Keychain.
 
 <div class="Alert">
 
@@ -428,9 +504,51 @@ The AI chat feature supports:
 
 # Player Settings
 
-<div class="Alert">
+<figure>
+<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/settings/4-6_1.png" alt="Player settings">
+</figure>
 
-*Note:* Player settings feature is under development. Please stay tuned for updates.
+Player Settings are used to manage login behavior, skin site defaults, and authentication-related services.
+
+<div id="settings-offline-login" class="Task">
+
+## Offline Login
+
+<div id="aria-settings-offline-login" class="TaskBody" role="region" aria-hidden="false">
+
+Control whether offline login is enabled.
+
+When enabled, you can create and use offline player profiles without signing in with a premium account.
+
+</div>
+
+</div>
+
+<div id="settings-yggdrasil-server" class="Task">
+
+## Default Skin Site / Yggdrasil Server
+
+<div id="aria-settings-yggdrasil-server" class="TaskBody" role="region" aria-hidden="false">
+
+Set the default skin site or Yggdrasil authentication server address.
+
+This is useful when you use third-party authentication systems and want a unified default login source for player profiles.
+
+</div>
+
+</div>
+
+<div id="settings-authlib-injector" class="Task">
+
+## authlib-injector
+
+<div id="aria-settings-authlib-injector" class="TaskBody" role="region" aria-hidden="false">
+
+The Player Settings page displays authlib-injector download and status information.
+
+When using Yggdrasil or other third-party authentication services, the launcher can rely on authlib-injector for compatibility support.
+
+</div>
 
 </div>
 
