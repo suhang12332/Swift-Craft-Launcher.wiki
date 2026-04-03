@@ -148,6 +148,56 @@ The installed modpack will appear in the "Game List" on the left.
 
 </div>
 
+# Add Servers
+
+Swift Craft Launcher can add server resources from the Resource List directly into a game instance. After the action completes, the launcher writes the server entry into the standard Minecraft `servers.dat` file inside that instance's profile directory.
+
+<div id="server-step1" class="Task">
+
+## Step 1: Open the Server Resource Dialog
+
+<div id="aria-server-step1" class="TaskBody" role="region" aria-hidden="false">
+
+In the "Resource List", switch to the server resource list, then click "Add" on the target server resource. A detail dialog will open; for server resources, both the dialog title and the primary button will show "Add Server".
+
+<figure>
+<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/addresources/3-6_5.png" alt="Add server">
+</figure>
+
+</div>
+
+</div>
+
+<div id="server-step2" class="Task">
+
+## Step 2: Choose a Game Instance
+
+<div id="aria-server-step2" class="TaskBody" role="region" aria-hidden="false">
+
+The dialog first loads the server details and the list of compatible game instances. The launcher automatically filters out any instances that already contain the same server address, so the list only shows instances where this server can still be added. Select the target instance, then click "Add Server".
+
+<figure>
+<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/addresources/3-6_6.png" alt="Choose instance and add server">
+</figure>
+
+</div>
+
+</div>
+
+<div id="server-step3" class="Task">
+
+## Step 3: Save to the Server List
+
+<div id="aria-server-step3" class="TaskBody" role="region" aria-hidden="false">
+
+The launcher parses the server address from the resource details and uses the resource title as the server name, then writes the result into the target instance's `servers.dat`. After that, the server will appear in that instance's server list.
+
+This feature depends on the server address being available in the resource details. If the launcher cannot parse a valid address, adding the server will fail and an invalid address error will be shown.
+
+</div>
+
+</div>
+
 <div class="LinkUniversal">
 
 <a href="home" class="xRef AppleTopic">← Back to Index</a>
