@@ -172,6 +172,20 @@ When enabled, experimental snapshot builds are shown while creating a game or ch
 
 </div>
 
+<div id="settings-modpack-export-format" class="Task">
+
+## Modpack Export Format
+
+<div id="aria-settings-modpack-export-format" class="TaskBody" role="region" aria-hidden="false">
+
+Set the default format used when exporting modpacks. Available options: **CurseForge** and **Modrinth**.
+
+If you plan to publish the modpack on CurseForge, choose **CurseForge** format. If you plan to publish it on Modrinth, choose **Modrinth** format.
+
+</div>
+
+</div>
+
 <div id="settings-ai-crash" class="Task">
 
 ## AI Crash Analysis
