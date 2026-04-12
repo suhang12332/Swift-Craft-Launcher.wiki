@@ -210,6 +210,28 @@ Set the global default memory range (Xms-Xmx).
 
 </div>
 
+<div id="settings-java-runtime-reinstall" class="Task">
+
+## Java Runtimes and Reinstall
+
+<div id="aria-settings-java-runtime-reinstall" class="TaskBody" role="region" aria-hidden="false">
+
+When the launcher detects usable Java runtime components under your working directory, a **Java runtimes** section appears in Game Settings. Use the pop-up menu to choose which component to work with (for example, the runtime required by a specific Minecraft version line).
+
+The **Help** button next to it shows the selected runtime’s executable path and a summary of the `java --version` output.
+
+**Reinstall:** For the selected component, the launcher **deletes the entire folder** for that component under the runtimes directory, then **downloads and installs it again**. A download progress window opens during the process; after it finishes and the window closes, the list refreshes automatically. Reinstall is disabled while a download is already in progress.
+
+<div class="Alert">
+
+*Note:* When the launcher first downloads a missing component automatically, it uses the same approach—clear that component’s directory first—so the install is consistent.
+
+</div>
+
+</div>
+
+</div>
+
 <div id="settings-sync-language" class="Task">
 
 ## Sync Language to options.txt
