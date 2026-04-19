@@ -20,7 +20,7 @@ Swift Craft Launcher provides various configuration options to customize your ex
 
 <div id="aria-settings-language" class="TaskBody" role="region" aria-hidden="false">
 
-Select the application language. Changes require restarting the application to take effect.
+Select the application language. Changes require restarting the application to take effect. (You will be directed to System Settings, where the system manages the language preference.)
 
 Supported languages: Arabic (ar), Danish (da), German (de), English (en), Spanish (es), Finnish (fi), French (fr), Hindi (hi), Italian (it), Japanese (ja), Korean (ko), Norwegian Bokmål (nb), Dutch (nl), Polish (pl), Portuguese (pt), Russian (ru), Swedish (sv), Thai (th), Turkish (tr), Vietnamese (vi), Simplified Chinese (zh-Hans), Traditional Chinese (zh-Hant).
 
