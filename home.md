@@ -16,7 +16,7 @@
 
 Welcome to Swift Craft Launcher, a native macOS Minecraft launcher built with SwiftUI. This help guide will walk you through all features and how to use them.
 
-*Note:* This documentation is based on version 1.1.5(69). The launcher and documentation are still in early development, and there may be some inconsistencies. Thank you for your understanding.
+*Note:* This documentation is based on version 1.1.8(72). The launcher and documentation are still in early development, and there may be some inconsistencies. Thank you for your understanding.
 
 </div>
 

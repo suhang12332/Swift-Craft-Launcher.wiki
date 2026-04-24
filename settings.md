@@ -560,6 +560,22 @@ When enabled, you can create and use offline player profiles without signing in 
 
 </div>
 
+<div id="settings-history-skin-library" class="Task">
+
+## History Skin Library
+
+<div id="aria-settings-history-skin-library" class="TaskBody" role="region" aria-hidden="false">
+
+Controls whether the History Skin Library entry is shown in the Skin Tool page, and whether successfully uploaded skins are written to the history library.
+
+When disabled, the history library entry is hidden in the Skin Tool page, and newly successful uploads are not saved to the history library.
+
+This toggle does not automatically delete existing history data. To clean it up, remove entries manually in the history library pop-up.
+
+</div>
+
+</div>
+
 <div id="settings-yggdrasil-server" class="Task">
 
 ## Default Skin Site / Yggdrasil Server
