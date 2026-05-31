@@ -544,7 +544,29 @@ The AI chat feature supports:
 <img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/settings/4-6_1.png" alt="Player settings">
 </figure>
 
-Player Settings are used to manage login behavior, skin site defaults, and authentication-related services.
+Player Settings are used to manage login behavior, skin site defaults, friends, and authentication-related services.
+
+<div id="settings-ephemeral-login" class="Task">
+
+## Incognito Login
+
+<div id="aria-settings-ephemeral-login" class="TaskBody" role="region" aria-hidden="false">
+
+Controls whether sign-in uses a **private browser session** when authentication happens in the browser.
+
+When enabled, both Microsoft premium login and third-party skin site (Yggdrasil) login use a separate incognito browser window and **do not share cookies with your default system browser**. This helps avoid accidentally using an already signed-in browser account on the same Mac, but you will usually need to **enter your account and password again on each login**.
+
+When disabled, the sign-in flow may reuse an existing browser session, which is more convenient but offers less privacy isolation.
+
+<div class="Alert">
+
+*\[Note\]* This option only affects browser behavior during login. It does not change how saved player profiles or tokens are stored.
+
+</div>
+
+</div>
+
+</div>
 
 <div id="settings-offline-login" class="Task">
 
@@ -571,6 +593,64 @@ Controls whether the History Skin Library entry is shown in the Skin Tool page, 
 When disabled, the history library entry is hidden in the Skin Tool page, and newly successful uploads are not saved to the history library.
 
 This toggle does not automatically delete existing history data. To clean it up, remove entries manually in the history library pop-up.
+
+</div>
+
+</div>
+
+<div id="settings-minecraft-friends-presence" class="Task">
+
+## Friend Activity Notifications
+
+<div id="aria-settings-minecraft-friends-presence" class="TaskBody" role="region" aria-hidden="false">
+
+Controls whether the launcher checks friend activity in the background and alerts you with **system notifications**.
+
+When enabled, and when the **currently selected player is a Microsoft premium account**, the launcher periodically checks friend status in the background. If a friend comes online, goes offline, or sends you an invite, macOS system notifications are sent.
+
+**Requirements:**
+
+- This toggle is turned on;
+
+- A Microsoft premium player is selected in the sidebar or player list (not an offline profile, and not a profile tied only to a third-party skin site);
+
+- Notifications are enabled for Swift Craft Launcher in **System Settings → Notifications**, and the alert style is set to **Alerts**; otherwise banners or list entries may not appear.
+
+When disabled, the launcher does not poll friend status in the background and does not push related system notifications. You can still open the friends panel manually from the **Friends** button in the main toolbar.
+
+<div class="Alert">
+
+*\[Note\]* Friend activity notifications are a **launcher-local** reminder feature, separate from the account-side switches under **Minecraft Account Friends** below. However, if you disable the friend list or related options on your account, fewer friend-related events will be available to notify you about.
+
+</div>
+
+</div>
+
+</div>
+
+<div id="settings-minecraft-friends-account" class="Task">
+
+## Minecraft Account Friends
+
+<div id="aria-settings-minecraft-friends-account" class="TaskBody" role="region" aria-hidden="false">
+
+Lets you view and change friend-related settings stored on your **official Microsoft Minecraft account**, keeping the launcher aligned with the in-game friends system.
+
+This section appears only when the **currently selected player is an online premium account**. When you open Player Settings, switch the current player, or tap **Reload from account**, the launcher fetches the latest state from the network. Changing either switch writes the update back to the official servers and syncs again to confirm.
+
+**Available options:**
+
+- **Enable friend list** — controls whether the Minecraft friend list is enabled for the account;
+
+- **Accept friend invites** — controls whether friend invites from other players can be accepted.
+
+While loading or saving, the toggles are temporarily disabled and a progress indicator is shown. If the token is invalid or a network error occurs, the launcher shows an error and tries to restore the latest server-side state.
+
+<div class="Alert">
+
+*\[Important\]* These are **official account settings** and affect friend-related capabilities in both the game and the launcher, not just local display preferences. This is different from **Friend Activity Notifications**, which only controls whether the launcher proactively sends system notifications.
+
+</div>
 
 </div>
 
