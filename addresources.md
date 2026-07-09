@@ -27,7 +27,7 @@ Adding resource packs, data packs, and shaders follows the same process as insta
 In the "Game List" on the left, select the game for which you want to install mods, then click the top button to enter the "Resource Library".
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/addresources/3-1_1.png" alt="Resource Library">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/addresources/3-1_1.png" alt="Resource Library">
 </figure>
 
 </div>
@@ -43,7 +43,7 @@ In the "Game List" on the left, select the game for which you want to install mo
 Select the "Mods" option at the top, use the search bar on the right to find the mod you want to add. Once you find the mod, click "Install".
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/addresources/3-1_2.png" alt="Mod search">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/addresources/3-1_2.png" alt="Mod search">
 </figure>
 
 </div>
@@ -59,7 +59,7 @@ Select the "Mods" option at the top, use the search bar on the right to find the
 Some mods may display an interface as shown. This is because the mod requires other mods as dependencies to run. Don't worry, after clicking "Download All", the launcher will automatically install them for you. After the mod installation is complete, click the top button to return to "Installed".
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/addresources/3-1_3.png" alt="Dependency installation">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/addresources/3-1_3.png" alt="Dependency installation">
 </figure>
 
 </div>
@@ -75,7 +75,7 @@ Some mods may display an interface as shown. This is because the mod requires ot
 When the mod you just downloaded appears on the "Installed" page, the mod has been installed.
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/addresources/3-1_4.png" alt="Installed mods">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/addresources/3-1_4.png" alt="Installed mods">
 </figure>
 
 </div>
@@ -93,7 +93,7 @@ When the mod you just downloaded appears on the "Installed" page, the mod has be
 In the "Resource List" on the left, select "Modpacks". In the top search bar, search for the modpack you want to add, then click "Install".
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/addresources/3-6_1.png" alt="Modpack search">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/addresources/3-6_1.png" alt="Modpack search">
 </figure>
 
 </div>
@@ -109,7 +109,7 @@ In the "Resource List" on the left, select "Modpacks". In the top search bar, se
 Select "Game Version" and "Modpack Version", name the version, then click "Download".
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/addresources/3-6_2.png" alt="Modpack configuration">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/addresources/3-6_2.png" alt="Modpack configuration">
 </figure>
 
 </div>
@@ -125,7 +125,7 @@ Select "Game Version" and "Modpack Version", name the version, then click "Downl
 The launcher will automatically install Java and the modpack for you.
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/addresources/3-6_3.png" alt="Modpack installation">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/addresources/3-6_3.png" alt="Modpack installation">
 </figure>
 
 </div>
@@ -141,7 +141,7 @@ The launcher will automatically install Java and the modpack for you.
 The installed modpack will appear in the "Game List" on the left.
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/addresources/3-6_4.png" alt="Modpack complete">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/addresources/3-6_4.png" alt="Modpack complete">
 </figure>
 
 </div>
@@ -161,7 +161,7 @@ Swift Craft Launcher can add server resources from the Resource List directly in
 In the "Resource List", switch to the server resource list, then click "Add" on the target server resource. A detail dialog will open; for server resources, both the dialog title and the primary button will show "Add Server".
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/addresources/3-6_5.png" alt="Add server">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/addresources/3-6_5.png" alt="Add server">
 </figure>
 
 </div>
@@ -177,7 +177,7 @@ In the "Resource List", switch to the server resource list, then click "Add" on 
 The dialog first loads the server details and the list of compatible game instances. The launcher automatically filters out any instances that already contain the same server address, so the list only shows instances where this server can still be added. Select the target instance, then click "Add Server".
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/addresources/3-6_6.png" alt="Choose instance and add server">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/addresources/3-6_6.png" alt="Choose instance and add server">
 </figure>
 
 </div>

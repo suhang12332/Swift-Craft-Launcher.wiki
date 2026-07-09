@@ -11,7 +11,7 @@ Swift Craft Launcher provides various configuration options to customize your ex
 # General Settings
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/settings/4-1_1.png" alt="General settings">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/settings/4-1_1.png" alt="General settings">
 </figure>
 
 <div id="settings-language" class="Task">
@@ -143,7 +143,7 @@ This helps control how tall modal panels appear on different screen sizes. Incre
 # Game Settings
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/settings/4-3_1.png" alt="Game settings">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/settings/4-3_1.png" alt="Game settings">
 </figure>
 
 <div id="settings-api-source" class="Task">
@@ -277,7 +277,7 @@ This can free disk space, but the launcher may need to download the same resourc
 Game Advanced Settings are per-game-instance settings. This tab is only available after a specific game has been selected.
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/settings/4-4_1.png" alt="Game advanced settings">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/settings/4-4_1.png" alt="Game advanced settings">
 </figure>
 
 <div id="settings-java-path" class="Task">
@@ -387,7 +387,7 @@ Set environment variables for game runtime.
 # AI Settings
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/settings/4-5_1.png" alt="AI settings">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/settings/4-5_1.png" alt="AI settings">
 </figure>
 
 Swift Craft Launcher integrates AI assistant functionality, supporting multiple AI providers for game crash analysis, problem solving, and other scenarios.
@@ -541,7 +541,7 @@ The AI chat feature supports:
 # Player Settings
 
 <figure>
-<img src="https://suhang12332.github.io/Swift-Craft-Launcher-Assets/imagebed/settings/4-6_1.png" alt="Player settings">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/settings/4-6_1.png" alt="Player settings">
 </figure>
 
 Player Settings are used to manage login behavior, skin site defaults, friends, and authentication-related services.
