@@ -6,7 +6,7 @@
 
 # Account Login
 
-Swift Craft Launcher supports three main login methods: Offline mode, Microsoft official login, and third-party authentication server login.<span style="color: #ff3b30;"> ⚠ Important: All login methods require a legitimate copy of Minecraft. Please ensure you own a valid game license.</span>
+Swift Craft Launcher supports three main login methods: Offline mode, Microsoft official login, and third-party authentication server login. **⚠ Important: All login methods require a legitimate copy of Minecraft. Please ensure you own a valid game license.**
 
 # Offline Mode
 
