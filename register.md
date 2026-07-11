@@ -6,11 +6,11 @@
 
 # Account Login
 
-Swift Craft Launcher supports three main login methods: Offline mode, Microsoft official login, and third-party authentication server login. **⚠ Important: All login methods require a legitimate copy of Minecraft. Please ensure you own a valid game license.**
+Swift Craft Launcher supports three main login methods: Offline mode, Microsoft official login, and third-party authentication server login. **⚠️ Important: All login methods require a legitimate copy of Minecraft. Please ensure you own a valid game license.**
 
 # Offline Mode
 
-No network verification required. Enter any username to start playing. Only suitable for single-player mode or servers with online authentication disabled.
+No network verification required. Enter any username to start playing. Only suitable for single-player mode or servers with online authentication disabled. **⚠️ This feature is only available when a legitimate Minecraft account is logged in.**
 
 <div id="offline-step1" class="Task">
 
@@ -146,7 +146,7 @@ When your player information appears in the bottom left corner of the launcher, 
 
 # Third-Party Login
 
-Sign in with a third-party Minecraft authentication server such as LittleSkin, MUA, or Ely.By. After login, you can choose from the roles returned by that server, and the launcher will automatically connect the correct authentication and skin service when the game starts.
+Sign in with a third-party Minecraft authentication server such as LittleSkin, MUA, or Ely.By. After login, you can choose from the roles returned by that server, and the launcher will automatically connect the correct authentication and skin service when the game starts. **⚠️ This feature is only available when a legitimate Minecraft account is logged in.**
 
 <div id="thirdparty-step1" class="Task">
 
