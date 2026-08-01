@@ -119,7 +119,7 @@ Click "Skin Manager" to open the skin management interface.
 In the Skin Manager, you can see the list of previously uploaded skins.
 
 <figure>
-<img src="https://swift-craft-launcher-imagebed.pages.dev/help/editskins/5_7.png" alt="History skin list">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/editskins/5_6.png" alt="History skin list">
 </figure>
 
 </div>
