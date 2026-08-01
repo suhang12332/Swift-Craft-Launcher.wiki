@@ -90,6 +90,54 @@ If the character avatar in the bottom left corner is replaced with your new skin
 
 </div>
 
+# Use Previously Uploaded Skins
+
+Swift Craft Launcher supports saving previously uploaded skins, allowing you to quickly switch between skins you've used before. This feature is only available for premium accounts with the history skin option enabled in player settings.
+
+<div id="history-step1" class="Task">
+
+## Step 1: Open Skin Manager
+
+<div id="aria-history-step1" class="TaskBody" role="region" aria-hidden="false">
+
+Click "Skin Manager" to open the skin management interface.
+
+<figure>
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/editskins/5_1.png" alt="Skin Manager">
+</figure>
+
+</div>
+
+</div>
+
+<div id="history-step3" class="Task">
+
+## Step 3: View History Skin List
+
+<div id="aria-history-step3" class="TaskBody" role="region" aria-hidden="false">
+
+In the Skin Manager, you can see the list of previously uploaded skins.
+
+<figure>
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/editskins/5_7.png" alt="History skin list">
+</figure>
+
+</div>
+
+</div>
+
+<div id="history-step4" class="Task">
+
+## Step 4: Select and Apply History Skin
+
+<div id="aria-history-step4" class="TaskBody" role="region" aria-hidden="false">
+
+Click on the skin you want to use from the history list, then click "Apply Changes" to quickly switch to that skin.
+
+</div>
+
+</div>
+
 <div class="LinkUniversal">
 
 <a href="home" class="xRef AppleTopic">← Back to Index</a>
