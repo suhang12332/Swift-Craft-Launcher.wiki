@@ -140,20 +140,20 @@ You can view detailed installation progress in the progress interface. After ins
 
 </div>
 
-# Import from Other Launchers
+# Download Modpack from Link
 
-Swift Craft Launcher supports importing game instances from other Minecraft launchers (such as MultiMC, Prism Launcher, etc.), including Mods, configuration files, saves, etc. Supported launcher types include MultiMC and Prism Launcher (MultiMC fork).
+Swift Craft Launcher supports downloading modpacks from links for modpack parsing and installation. Supports standard Modrinth and CurseForge modpacks (.mrpack and .zip)
 
 <div id="import-launcher-step1" class="Task">
 
-## Step 1: Select Launcher Type and Instance Folder
+## Step 1: Paste Modpack Link
 
 <div id="aria-import-launcher-step1" class="TaskBody" role="region" aria-hidden="false">
 
-Click the "Import from Other Launcher" button in the launcher, then select the launcher type (MultiMC or Prism Launcher), and select the instance folder to import.
+Click the "Download" button in the launcher and paste the modpack link.
 
 <figure>
-<img src="https://swift-craft-launcher-imagebed.pages.dev/help/addgame/5_4.png" alt="Select launcher type and instance">
+<img src="https://swift-craft-launcher-imagebed.pages.dev/help/addgame/5_4.png" alt="Download">
 </figure>
 
 </div>
@@ -166,7 +166,7 @@ Click the "Import from Other Launcher" button in the launcher, then select the l
 
 <div id="aria-import-launcher-step2" class="TaskBody" role="region" aria-hidden="false">
 
-The launcher will automatically parse the instance configuration file and display instance information, including: game name, game version, Mod Loader type and version. The game name will be automatically filled with the instance name, and you can also customize it.
+The launcher will automatically parse the downloaded modpack and display modpack information, including: game name, game version, Mod Loader type and version. The game name will be automatically filled with the instance name, and you can also customize it.
 
 <figure>
 
