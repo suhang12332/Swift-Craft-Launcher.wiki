@@ -84,48 +84,6 @@ Set the number of concurrent downloads, range: 1-64. Higher concurrency can impr
 
 </div>
 
-<div id="settings-github-proxy" class="Task">
-
-## GitHub Proxy Settings
-
-<div id="aria-settings-github-proxy" class="TaskBody" role="region" aria-hidden="false">
-
-Configure GitHub proxy settings to automatically add proxy prefixes to GitHub-related URLs, helping resolve access issues in certain regions.
-
-**Enable/Disable Toggle:** Control whether to apply proxy to GitHub URLs. Default: Enabled.
-
-**Proxy URL:** Configure the proxy server address. Default: `https://gh-proxy.com`. The proxy URL must be a valid URL with `http://` or `https://` protocol.
-
-**Automatic Application:** The launcher automatically applies proxy to the following GitHub domains:
-
-- `github.com` - GitHub repository pages and releases
-
-- `raw.githubusercontent.com` - Raw file content
-
-**Excluded Domains:** The following domains are not proxied:
-
-- `api.github.com` - GitHub API endpoints (usually accessible without proxy)
-
-**Use Cases:**
-
-- GitHub API calls (latest releases, contributors, appcast, etc.)
-
-- File downloads from GitHub repositories
-
-- Mod pack dependency downloads
-
-- Sparkle update service downloads
-
-<div class="Alert">
-
-*Note:* The proxy is automatically applied when enabled. You don't need to manually configure each URL. If the default proxy is unavailable, you can replace it with other GitHub proxy services such as `https://ghproxy.com` or `https://mirror.ghproxy.com`.
-
-</div>
-
-</div>
-
-</div>
-
 <div id="settings-sheet-height-limit" class="Task">
 
 ## Global Sheet Height Limit
