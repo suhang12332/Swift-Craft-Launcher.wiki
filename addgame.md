@@ -72,7 +72,7 @@ Wait for the download to complete. When the newly installed version appears in t
 
 # Import Mod Pack
 
-Swift Craft Launcher supports importing mod packs (ModPack) from local file system, supporting Modrinth and CurseForge format mod packs. Supported formats include .zip and .mrpack files.
+Swift Craft Launcher supports importing mod packs (ModPack) from local file system, supporting Modrinth, CurseForge, and MMC format mod packs. Supported formats include .zip and .mrpack files, where MMC format mod packs are .zip files containing mmc-pack.json.
 
 <div id="import-modpack-step1" class="Task">
 
