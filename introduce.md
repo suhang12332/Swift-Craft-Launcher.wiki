@@ -14,7 +14,7 @@ Swift Craft Launcher is a native macOS Minecraft launcher built with SwiftUI, pr
 
 <div id="aria-core-features" class="TaskBody" role="region" aria-hidden="false">
 
-- **Multi-version Minecraft Support** - ARM: 1.13+, Intel: Untested
+- **Multi-version Minecraft Support** - ARM: 1.8+, Intel: Untested
 
 - **Microsoft Account Authentication** - Secure OAuth integration with device code flow support
 
