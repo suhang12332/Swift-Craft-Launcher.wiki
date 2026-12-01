@@ -7,7 +7,7 @@
 <div class="Hero">
 
 <figure class="app-icon">
-<img width="64" height="64" src="https://swift-craft-launcher-api.pages.dev/api/assets/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac512pt2x.png" alt="Swift Craft Launcher icon">
+<img width="64" height="64" src="https://swift-craft-launcher-api.pages.dev/api/assets/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac256pt2x.png" alt="Swift Craft Launcher icon">
 </figure>
 
 <div>
