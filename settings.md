@@ -1,7 +1,7 @@
 <span id="settings"></span>
 
 <figure class="topicIcon">
-<img width="48" height="48" src="https://swift-craft-launcher-api.pages.dev/api/assets/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac32pt2x.png" alt="">
+<img width="48" height="48" src="https://swift-craft-launcher-api.pages.dev/api/assets/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac128pt2x.png" alt="">
 </figure>
 
 # Launcher Settings
