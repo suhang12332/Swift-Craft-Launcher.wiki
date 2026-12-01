@@ -1,7 +1,7 @@
 <span id="addgame"></span>
 
 <figure class="topicIcon">
-<img width="48" height="48" src="https://swift-craft-launcher-api.pages.dev/api/assets/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac128pt2x.png" alt="">
+<img width="48" height="48" src="https://swift-craft-launcher-api.pages.dev/api/assets/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac128pt1x.png" alt="">
 </figure>
 
 # Add Game
